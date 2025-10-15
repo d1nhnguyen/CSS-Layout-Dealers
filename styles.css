@@ -1,0 +1,100 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+}
+.font-dancing-script {
+    font-family: 'Dancing Script', cursive;
+}
+.btn-subscribe {
+    background: linear-gradient(to bottom, #8699a7, #6c7e8d);
+}
+.btn-buy {
+    background: linear-gradient(to bottom, #a5d147, #8ac036);
+}
+    .btn-see {
+    background: linear-gradient(to bottom, #a5d147, #8ac036);
+}
+
+.nav-separator {
+    display: inline-block;
+    width: 2px; 
+    height: 14px;
+    background-image: radial-gradient(circle, #d1d5db 1px, transparent 1px);
+    background-size: 2px 4px; 
+    background-repeat: repeat-y;
+    vertical-align: middle;
+    margin: 0 0.75rem;
+}
+
+.signup-form {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    padding-top: 1.5rem; 
+    border-radius: 0.25rem; 
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #e5e7eb; 
+    width: 100%;
+    max-width: 420px;
+}
+
+.signup-form::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background-size: 34px 34px;
+    background-image: repeating-linear-gradient(
+        -45deg,
+        #ef4444 0, #ef4444 8px,
+        transparent 8px, transparent 17px,
+        #3b82f6 17px, #3b82f6 25px,
+        transparent 25px, transparent 34px
+    );
+}
+
+.signup-form > * {
+    position: relative;
+    z-index: 1;
+}
+
+.dotted-hr {
+    border: 0;
+    border-top: 1px dotted #d1d5db; 
+    margin: 2rem 0;
+}
+
+.postage-stamp-effect {
+    --radius: 12px;
+    --spacing: 32px;
+    --hole-color: white;
+    position: relative;
+}
+
+.postage-stamp-effect::before,
+.postage-stamp-effect::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: calc(var(--radius) * 2);
+    background: radial-gradient(circle at center, var(--hole-color) var(--radius), transparent calc(var(--radius) + 0.5px));
+    background-size: calc(var(--radius) * 3) calc(var(--radius) * 2);
+    background-repeat: repeat-x;
+}
+
+.postage-stamp-effect::before {
+    top: calc(var(--radius) * -1);
+}
+
+.postage-stamp-effect::after {
+    bottom: calc(var(--radius) * -1); 
+}
+
+@media (min-width: 768px) { 
+    .footer-grid > div:not(:last-child) {
+        border-right: 1px dotted #d1d5db;
+    }
+}

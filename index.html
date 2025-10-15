@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dealers - Daily Deals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container mx-auto p-4 md:p-8 max-w-6xl">
+
+        <!-- Header -->
+        <header class="mb-8">
+            <div class="flex flex-col md:flex-row justify-between items-start pb-4 border-b border-gray-200 gap-6">
+                <!-- Logo & Nav -->
+                <div>
+                    <h1 class="font-dancing-script text-5xl text-gray-700 mb-4">Dealers</h1>
+                    <nav class="flex flex-wrap items-center text-gray-600 text-sm">
+                        <a href="#" class="hover:text-gray-900">Home</a>
+                        <span class="nav-separator hidden sm:inline"></span>
+                        <a href="#" class="hover:text-gray-900">About</a>
+                        <span class="nav-separator hidden sm:inline"></span>
+                        <a href="#" class="hover:text-gray-900">All Deals</a>
+                        <span class="nav-separator hidden sm:inline"></span>
+                        <a href="#" class="hover:text-gray-900">Submit Your Deal</a>
+                        <span class="nav-separator hidden sm:inline"></span>
+                        <a href="#" class="hover:text-gray-900">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                            </svg>
+                        </a>
+                    </nav>
+                </div>
+
+                <!-- Signup Form -->
+                <div class="signup-form mt-2 md:mt-0 w-full md:w-auto">
+                     <p class="text-sm text-gray-600 mb-3">Sign up for free to get deals directly to your mailbox</p>
+                     <div class="flex items-center">
+                        <input type="email" placeholder="Enter Your E-mail Address" class="border border-gray-300 rounded-l-md p-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-full">
+                        <button class="btn-subscribe text-white px-4 py-2 rounded-r-md text-sm font-semibold hover:opacity-90 transition-opacity shadow-md flex-shrink-0">Subscribe Me</button>
+                     </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Deal -->
+        <main class="bg-white p-6 rounded-lg shadow-md mb-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="lg:col-span-2">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">This is one very amazing deal</h2>
+                    <div class="bg-red-400 h-80 rounded-lg mb-4"></div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+                <div class="bg-gray-100 border border-black-400 p-4 flex flex-col items-center text-center h-full postage-stamp-effect">
+                    <h3 class="font-semibold text-gray-700">This deal will end in:</h3>
+                    <p class="text-lg text-gray-600 mb-4">6 days 1 hrs 52 min 51 sec</p>
+                    <div class="bg-white border border-dashed border-gray-300 rounded-lg p-4 w-full mb-4">
+                        <p class="text-gray-500 text-sm">Discount</p>
+                        <p class="text-5xl font-bold text-red-500">43%</p>
+                        <div class="flex justify-around mt-2 text-sm text-gray-600">
+                            <div>
+                                <p class="font-semibold">Deal Value</p>
+                                <p>$47</p>
+                            </div>
+                            <div>
+                                <p class="font-semibold">You Save</p>
+                                <p>$20</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex gap-2 mb-4">
+                        <div class="bg-blue-400 text-white text-xs px-3 py-1 rounded">Tweet 9</div>
+                        <div class="bg-blue-600 text-white text-xs px-3 py-1 rounded">Like 5</div>
+                    </div>
+                    <button class="btn-buy text-white font-bold text-2xl py-4 w-full rounded-lg shadow-lg hover:opacity-95 transition-opacity mt-auto">Buy this deal - 27$</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Logos -->
+        <hr class="dotted-hr">
+        <section class="mb-8 flex flex-col sm:flex-row justify-around items-center text-gray-400 font-bold text-xl gap-8 py-6 sm:gap-0 sm:py-0 sm:h-20">
+             <h2 class="font-dancing-script text-3xl text-gray-500">Dealers</h2>
+             <p>THEMES KINGDOM</p>
+             <p class="italic">DovesMedic</p>
+             <p>THEMES KINGDOM</p>
+             <p class="font-bold italic">Sm</p>
+        </section>
+        <hr class="dotted-hr">
+
+
+        <!-- Other Deals -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <!-- Deal Card 1 -->
+            <div class="bg-white p-4 rounded-lg shadow-md md:border-r md:border-dotted md:border-gray-300 lg:border-r">
+                <h4 class="font-semibold text-gray-800 mb-2">Lorem Ipsum Dolor Deal</h4>
+                <div class="bg-red-400 h-32 rounded-lg mb-3"></div>
+                <div class="flex justify-between text-xs text-gray-600 mb-2 border-b pb-2">
+                    <div><span class="font-semibold">Deal Value:</span> $47</div>
+                    <div><span class="font-semibold">Discount:</span> 43%</div>
+                    <div><span class="font-semibold">You Save:</span> $20</div>
+                </div>
+                <div class="flex justify-between items-center">
+                    <p class="text-xs text-gray-500">71 days 23 hrs 38 min38 sec</p>
+                    <a href="#" class="btn-see text-white text-sm font-semibold px-4 py-2 rounded-md shadow hover:opacity-90 transition-opacity">SEE DEAL</a>
+                </div>
+            </div>
+            <!-- Deal Card 2 -->
+             <div class="bg-white p-4 rounded-lg shadow-md lg:border-r lg:border-dotted lg:border-gray-300">
+                <h4 class="font-semibold text-gray-800 mb-2">Lorem Ipsum Dolor Deal</h4>
+                <div class="bg-red-400 h-32 rounded-lg mb-3"></div>
+                <div class="flex justify-between text-xs text-gray-600 mb-2 border-b pb-2">
+                    <div><span class="font-semibold">Deal Value:</span> $47</div>
+                    <div><span class="font-semibold">Discount:</span> 43%</div>
+                    <div><span class="font-semibold">You Save:</span> $20</div>
+                </div>
+                <div class="flex justify-between items-center">
+                    <p class="text-xs text-gray-500">71 days 23 hrs 38 min38 sec</p>
+                    <a href="#" class="btn-see text-white text-sm font-semibold px-4 py-2 rounded-md shadow hover:opacity-90 transition-opacity">SEE DEAL</a>
+                </div>
+            </div>
+            <!-- Deal Card 3 -->
+             <div class="bg-white p-4 rounded-lg shadow-md">
+                <h4 class="font-semibold text-gray-800 mb-2">Lorem Ipsum Dolor Deal</h4>
+                <div class="bg-red-400 h-32 rounded-lg mb-3"></div>
+                <div class="flex justify-between text-xs text-gray-600 mb-2 border-b pb-2">
+                    <div><span class="font-semibold">Deal Value:</span> $47</div>
+                    <div><span class="font-semibold">Discount:</span> 43%</div>
+                    <div><span class="font-semibold">You Save:</span> $20</div>
+                </div>
+                <div class="flex justify-between items-center">
+                    <p class="text-xs text-gray-500">71 days 23 hrs 38 min38 sec</p>
+                    <a href="#" class="btn-see text-white text-sm font-semibold px-4 py-2 rounded-md shadow hover:opacity-90 transition-opacity">SEE DEAL</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t border-gray-200 pt-8">
+            <div class="footer-grid grid grid-cols-1 md:grid-cols-3 gap-8 text-sm text-gray-600 mb-8">
+                <div>
+                    <h5 class="font-bold text-gray-800 mb-3">About Our Deals</h5>
+                    <p class="leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold text-gray-800 mb-3">Twitter Buzz</h5>
+                    <div class="space-y-3">
+                        <div class="p-3 bg-gray-50 border border-gray-200 rounded-lg">
+                            <p>7 Photoshop tips for designing clean and modern websites <a href="#" class="text-green-500 hover:text-orange-500">su.pr/TruOpp</a></p>
+                            <p class="text-xs text-gray-400 mt-1">1 Day Ago</p>
+                        </div>
+                        <div class="p-3 bg-gray-50 border border-gray-200 rounded-lg">
+                            <p>7 Photoshop tips for designing clean and modern websites <a href="#" class="text-green-500 hover:text-orange-500">su.pr/TruOpp</a></p>
+                            <p class="text-xs text-gray-400 mt-1">1 Day Ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold text-gray-800 mb-3">Other Pages</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-green-500 hover:text-orange-500">Home</a></li>
+                        <li><a href="#" class="text-green-500 hover:text-orange-500">About Our Deals</a></li>
+                        <li><a href="#" class="text-green-500 hover:text-orange-500">All Deals</a></li>
+                        <li><a href="#" class="text-green-500 hover:text-orange-500">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-xs text-gray-500 py-4 border-t border-gray-200">
+                <p>Copyright Information Goes Here 2012. All Rights Reserved.</p>
+                <p>Designed By: <a href="#" class="font-semibold hover:underline">Themes Kingdom</a></p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
